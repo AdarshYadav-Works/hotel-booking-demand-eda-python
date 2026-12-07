@@ -1,0 +1,7 @@
+guest_segment,Total_Bookings,Cancelled_Bookings,Cancellation_Rate,Booking_Share_%
+Unknown,4,4,100.0,0.0
+Two Adult Guests,81557,32421,39.75,68.31
+Family with Children,9332,3259,34.92,7.82
+Adult Group,5740,1960,34.15,4.81
+Single Guest,22577,6555,29.03,18.91
+Zero Guests,180,25,13.89,0.15

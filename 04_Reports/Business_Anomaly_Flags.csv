@@ -1,0 +1,6 @@
+Flag,Record Count,Percentage (%)
+negative_adr_flag,1,0.0008375910880308232
+zero_adr_flag,1959,1.640840941452383
+zero_guests_flag,180,0.1507663958455482
+zero_stay_flag,715,0.5988776279420387
+extreme_adr_flag,1,0.0008375910880308232

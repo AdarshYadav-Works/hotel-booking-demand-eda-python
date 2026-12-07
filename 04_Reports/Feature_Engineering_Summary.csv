@@ -1,0 +1,13 @@
+Feature,Data Type,Missing Values,Unique Values
+total_guests,float64,4,15
+total_nights,int64,0,45
+estimated_booking_value,float64,1,14552
+arrival_month_number,int64,0,12
+arrival_date,datetime64[ns],0,793
+arrival_year_month,string,0,26
+arrival_quarter,int32,0,4
+arrival_season,object,0,4
+lead_time_category,category,0,5
+guest_segment,object,0,6
+cancellation_status,object,0,2
+stay_duration_category,category,0,6

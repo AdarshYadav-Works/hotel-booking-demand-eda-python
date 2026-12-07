@@ -1,0 +1,15 @@
+Validation Check,Passed,Status
+Original booking records preserved,True,PASS
+Original dataset contains 32 columns,True,PASS
+Final dataset contains 53 columns,True,PASS
+No missing country values,True,PASS
+No negative values in cleaned ADR,True,PASS
+Valid cancellation indicators,True,PASS
+Booking count reconciliation,True,PASS
+No invalid arrival dates,True,PASS
+Hotel booking count reconciliation,True,PASS
+Monthly booking count reconciliation,True,PASS
+Estimated booking value reconciliation,True,PASS
+All engineered features available,True,PASS
+Executive findings generated,True,PASS
+Business action plan completed,True,PASS

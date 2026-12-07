@@ -1,0 +1,8 @@
+Quality Metric,Before Cleaning,After Cleaning
+Total Rows,119390,119390
+Total Columns,32,41
+Missing Country,488,0
+Missing Children,4,4
+Missing Agent,16340,16340
+Missing Company,112593,112593
+Negative ADR in Pricing Variable,1,0

@@ -1,0 +1,11 @@
+Variable,Skewness,Distribution,Direction
+previous_cancellations,24.458048723119287,Highly Skewed,Right Skewed
+previous_bookings_not_canceled,23.539799952843467,Highly Skewed,Right Skewed
+days_in_waiting_list,11.944353446438395,Highly Skewed,Right Skewed
+adr_clean,10.530804957851807,Highly Skewed,Right Skewed
+total_guests,10.15427256573051,Highly Skewed,Right Skewed
+booking_changes,6.000270054409322,Highly Skewed,Right Skewed
+total_nights,3.308771308928388,Highly Skewed,Right Skewed
+estimated_booking_value,2.981964046869507,Highly Skewed,Right Skewed
+total_of_special_requests,1.3491893774222594,Highly Skewed,Right Skewed
+lead_time,1.3465498727254264,Highly Skewed,Right Skewed

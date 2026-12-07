@@ -1,0 +1,3 @@
+cancellation_status,Count,Mean,Median,Standard_Deviation,Maximum
+Cancelled,44224,144.84881512301013,113.0,118.6248286362235,629
+Not Cancelled,75166,79.98468722560732,45.0,91.10988782426101,737

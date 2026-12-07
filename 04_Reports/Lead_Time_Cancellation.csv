@@ -1,0 +1,6 @@
+lead_time_category,Total_Bookings,Cancelled_Bookings,Cancellation_Rate,Booking_Share_%
+0-7 Days,19746,1902,9.63,16.54
+8-30 Days,18960,5283,27.86,15.88
+31-90 Days,29553,11141,37.7,24.75
+91-180 Days,26439,11821,44.71,22.15
+180+ Days,24692,14077,57.01,20.68

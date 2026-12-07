@@ -1,0 +1,18 @@
+Finding_ID,Finding
+F01,"The dataset contains 119,390 booking records."
+F02,"44,224 bookings were cancelled, representing an overall cancellation rate of 37.04%."
+F03,"City Hotel recorded the highest booking volume with 79,330 bookings."
+F04,City Hotel recorded the higher cancellation rate of 41.73%.
+F05,"The highest cancellation rate by lead-time category was observed in 180+ Days, at 57.01%."
+F06,The overall average daily rate was EUR 101.83.
+F07,The average booking lead time was 104.01 days.
+F08,The average accommodation stay duration was 3.43 nights.
+F09,Repeat guest bookings represented 3.19% of total bookings.
+F10,"The highest monthly booking volume occurred in 2017-05, with 6,313 bookings."
+F11,Spring recorded the highest average booking demand per observed month.
+F12,"PRT was the largest recorded geographical market, contributing 40.70% of all bookings."
+F13,"Total estimated accommodation booking value was EUR 42,723,561.33."
+F14,"Cancelled bookings represented an estimated value of EUR 16,727,237.12, equivalent to 39.15% of estimated booking value."
+F15,"Online TA recorded the highest estimated cancelled booking value among eligible market segments, at EUR 10,227,646.11."
+F16,"lead_time recorded the strongest absolute Pearson correlation with cancellation status among the selected numerical variables, with a coefficient of 0.2931."
+F17,The maximum VIF among selected explanatory variables was 1.200.

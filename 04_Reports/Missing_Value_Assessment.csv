@@ -1,0 +1,5 @@
+,Missing Values,Missing Percentage (%),Data Type
+company,112593,94.30689337465449,float64
+agent,16340,13.686238378423655,float64
+country,488,0.40874445095904177,object
+children,4,0.003350364352123293,float64
